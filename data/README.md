@@ -1,5 +1,8 @@
 # Data acquisition and preparation
 
+**Start with [Download and access guide](DOWNLOAD_GUIDE.md).** It contains direct/alternative source links and the data readiness gate.
+
+
 **Official dataset:** [ONS Consumer price inflation time series (MM23)](https://www.ons.gov.uk/economy/inflationandpriceindices/datasets/consumerpriceindices)
 
 Download 16 December 2026 edition CSV/XLSX (or previous edition via versions if updated). Use CPI index series for food groups and overall food; consult https://www.ons.gov.uk/economy/inflationandpriceindices/datasets/consumerpriceinflation for definitions.
