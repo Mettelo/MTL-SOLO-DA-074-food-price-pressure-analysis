@@ -1,0 +1,7 @@
+test_id,expected_condition,actual_result,evidence,status,notes
+T1,"Unique series-month",,,NOT_RUN,
+T2,"positive indices",,,NOT_RUN,
+T3,"no mixed measures",,,NOT_RUN,
+T4,"exact lag dates",,,NOT_RUN,
+T5,"five calculations checked by hand",,,NOT_RUN,
+T6,"no multiplying rates by arbitrary weights.",,,NOT_RUN,
